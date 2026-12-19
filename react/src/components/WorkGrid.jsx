@@ -7,7 +7,16 @@ const SIZES = [
   { value: 'tiny', label: 'Sidebar size' },
 ];
 
-const CATEGORIES = ['All', 'Food', 'Education', 'Books', 'Business'];
+const CATEGORIES = [
+  'All',
+  'Documentary',
+  'Sports',
+  'Business',
+  'Fitness',
+  'Food',
+  'Education',
+  'Books',
+];
 
 export function WorkGrid({ onOpenItem }) {
   const [size, setSize] = useState('full');
