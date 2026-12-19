@@ -12,6 +12,7 @@ const CATEGORIES = [
   'Documentary',
   'Sports',
   'Business',
+  'Health',
   'Fitness',
   'Food',
   'Education',
