@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Hookframe — YouTube Thumbnail Design</title>
+  <meta name="description" content="Portfolio website for a YouTube thumbnail designer. Thumbnails built to be understood in under a second, at full, feed, and sidebar size.">
+  <meta property="og:title" content="Hookframe — YouTube Thumbnail Design">
+  <meta property="og:description" content="YouTube thumbnails built to earn the click—designed with audience research, visual storytelling, and Photoshop + AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/work-2.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hookframe — YouTube Thumbnail Design">
+  <meta name="twitter:description" content="YouTube thumbnails built to earn the click—designed with audience research, visual storytelling, and Photoshop + AI.">
+  <meta name="twitter:image" content="img/work-2.jpg">
+  <meta name="claude:search" content="Portfolio website for a YouTube thumbnail designer. Shows four sample thumbnails in a grid that can be viewed at full, feed and sidebar size, a labelled anatomy of a thumbnail, the design process, services and a contact section. Bold condensed type on a cool grey ground with a blue accent. Also called a designer portfolio or creative studio site.">
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 22'%3E%3Crect x='2' y='2' width='28' height='18' rx='4' fill='none' stroke='%230C0F16' stroke-width='3.5'/%3E%3Crect x='22' y='15' width='8' height='5' rx='1.5' fill='%23E8213A'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('hookframe-theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page" id="top">
+    <header class="top">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>Hookframe</a>
+      <div class="top-right">
+        <nav class="nav" aria-label="Main">
+          <a href="#work">Work</a>
+          <a href="#process">Process</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="theme-btn" type="button" id="theme-toggle" aria-label="Toggle color theme">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span id="theme-label">Theme</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="hero">
+        <div>
+          <h1 class="display">Thumbnails that win the <em>click.</em></h1>
+          <p class="lead">I design YouTube thumbnails for creators in food, learning, books and business. Each one is built to be understood in under a second, at the size people actually see it.</p>
+          <div class="cta">
+            <a class="btn primary" href="#work">See the work</a>
+            <a class="btn" href="#contact">Get a quote</a>
+          </div>
+        </div>
+
+        <figure class="anatomy" id="anatomy">
+          <div class="frame">
+            <picture>
+              <source srcset="img/work-2.webp" type="image/webp">
+              <img src="img/work-2.jpg" alt="A thumbnail with a smiling presenter, a hand-drawn curve and the words Addicting Storytelling, marked with three labelled zones" width="1280" height="720" fetchpriority="high">
+            </picture>
+            <div class="zone face" data-zone="face"><b>A</b></div>
+            <div class="zone words" data-zone="words"><b>B</b></div>
+            <div class="zone badge" data-zone="badge"><b>C</b></div>
+          </div>
+          <ul class="legend">
+            <li data-zone="face"><b>A</b><span><strong>One face, one emotion.</strong> Eye contact pulls the viewer in first.</span></li>
+            <li data-zone="words"><b>B</b><span><strong>Two or three words.</strong> The title does the rest.</span></li>
+            <li data-zone="badge"><b>C</b><span><strong>Duration badge.</strong> Nothing important goes in this corner.</span></li>
+          </ul>
+          <p class="spec mono">1280 × 720 px · 16:9</p>
+        </figure>
+      </div>
+
+      <section id="work" data-size="full">
+        <div class="head">
+          <div>
+            <h2 class="display">Selected work</h2>
+            <p>Thumbnails are designed at 1280 × 720 and viewed much smaller. Switch the size to check that each idea still reads.</p>
+          </div>
+          <fieldset class="sizes">
+            <legend class="mono">Check at</legend>
+            <div class="seg" role="radiogroup" aria-label="Thumbnail preview size">
+              <label><input type="radio" name="size" value="full" checked><span>Full size</span></label>
+              <label><input type="radio" name="size" value="feed"><span>Feed size</span></label>
+              <label><input type="radio" name="size" value="tiny"><span>Sidebar size</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter thumbnails by niche">
+          <button class="filter-pill is-active" type="button" data-filter="all">All</button>
+          <button class="filter-pill" type="button" data-filter="Food">Food</button>
+          <button class="filter-pill" type="button" data-filter="Education">Education</button>
+          <button class="filter-pill" type="button" data-filter="Books">Books</button>
+          <button class="filter-pill" type="button" data-filter="Business">Business</button>
+        </div>
+
+        <div class="grid">
+          <article class="card" data-category="Food" data-stat="Split comparison · +3.1% CTR">
+            <button class="thumb" type="button" data-open="0" aria-label="Open the Mine vs Gordon Ramsay thumbnail">
+              <picture>
+                <source srcset="img/work-1.webp" type="image/webp">
+                <img src="img/work-1.jpg" alt="Two ceramic bowls of crispy tofu and broccoli held side by side, labelled Mine and Gordon Ramsay with arrows" width="1280" height="720" loading="lazy" decoding="async">
+              </picture>
+              <span class="dur">12:48</span>
+            </button>
+            <div class="meta">
+              <h3 class="vtitle">Mine vs. Gordon Ramsay: the tofu bowl</h3>
+              <div class="notes">
+                <span class="tag mono">Food</span>
+                <p>A split comparison. Two bowls, one label each, arrows pointing at the difference. The viewer picks a side before reading a word.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="Education" data-stat="Story curve · 24h turnaround">
+            <button class="thumb" type="button" data-open="1" aria-label="Open the Addicting Storytelling thumbnail">
+              <picture>
+                <source srcset="img/work-2.webp" type="image/webp">
+                <img src="img/work-2.jpg" alt="A smiling presenter in front of a hand-drawn curve with the words Addicting Storytelling" width="1280" height="720" loading="lazy" decoding="async">
+              </picture>
+              <span class="dur">18:02</span>
+            </button>
+            <div class="meta">
+              <h3 class="vtitle">How to tell stories people can't stop watching</h3>
+              <div class="notes">
+                <span class="tag mono">Education</span>
+                <p>A hand-drawn story curve runs behind the face and names the beats: hook, dance, direction, rhythm. A brush-stroke highlight marks the one word to read.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="Books" data-stat="Visual wall · Channel refresh">
+            <button class="thumb" type="button" data-open="2" aria-label="Open the book stack thumbnail">
+              <picture>
+                <source srcset="img/work-3.webp" type="image/webp">
+                <img src="img/work-3.jpg" alt="A smiling man between two tall stacks of business and self-improvement books" width="1280" height="720" loading="lazy" decoding="async">
+              </picture>
+              <span class="dur">24:31</span>
+            </button>
+            <div class="meta">
+              <h3 class="vtitle">The books that changed how I think</h3>
+              <div class="notes">
+                <span class="tag mono">Books</span>
+                <p>Real spines stack on both sides of the face. Titles read at full size. At feed size it becomes a wall of books, and that is the hook.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="Business" data-stat="Color contrast · A/B tested">
+            <button class="thumb" type="button" data-open="3" aria-label="Open the $0K to $100K a month thumbnail">
+              <picture>
+                <source srcset="img/work-4.webp" type="image/webp">
+                <img src="img/work-4.jpg" alt="A thoughtful man with his hand on his chin over a close crop of a banknote, with the words $0K/M to $100K/M" width="1280" height="720" loading="lazy" decoding="async">
+              </picture>
+              <span class="dur">15:27</span>
+            </button>
+            <div class="meta">
+              <h3 class="vtitle">From $0K to $100K a month</h3>
+              <div class="notes">
+                <span class="tag mono">Business</span>
+                <p>A giant outlined year sits behind the subject on a tight banknote crop. The headline changes colour at "to": white for the start, red for the goal.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="hint mono">Duration badges are examples. They show the corner to keep clear.</p>
+      </section>
+
+      <section id="process" class="bp-section">
+        <div class="bp-head">
+          <span class="bp-eyebrow mono">How I Work</span>
+          <h2 class="display">The Thumbnail Blueprint</h2>
+          <p>My YouTube thumbnail design process combines audience research, visual storytelling and Photoshop + AI design to create thumbnails that earn the click.</p>
+        </div>
+
+        <div class="bp-rail" aria-label="Blueprint stages">
+          <div class="bp-track">
+            <div class="bp-progress" id="bp-progress"></div>
+          </div>
+          <div class="bp-nodes" role="tablist" aria-label="Process steps">
+            <button class="bp-node is-active" type="button" role="tab" aria-selected="true" data-bp-node="0">
+              <span class="bp-node-num">01</span>
+              <span class="bp-node-title">Discovery &amp; Strategy</span>
+            </button>
+            <button class="bp-node" type="button" role="tab" aria-selected="false" data-bp-node="1">
+              <span class="bp-node-num">02</span>
+              <span class="bp-node-title">Ideation</span>
+            </button>
+            <button class="bp-node" type="button" role="tab" aria-selected="false" data-bp-node="2">
+              <span class="bp-node-num">03</span>
+              <span class="bp-node-title">Design</span>
+            </button>
+            <button class="bp-node" type="button" role="tab" aria-selected="false" data-bp-node="3">
+              <span class="bp-node-num">04</span>
+              <span class="bp-node-title">Delivery &amp; Feedback</span>
+            </button>
+          </div>
+        </div>
+
+        <ol class="bp-timeline" id="bp-timeline">
+          <li class="bp-step is-active" data-bp-step="0">
+            <div class="bp-step-top">
+              <span class="bp-num">01</span>
+              <span class="bp-stage-tag mono">Research</span>
+            </div>
+            <div class="bp-visual">
+              <div class="bp-dash">
+                <div class="bp-dash-card">
+                  <img src="img/work-1.jpg" alt="Competitor comparison thumbnail study" loading="lazy" decoding="async">
+                  <span>Ref A</span>
+                </div>
+                <div class="bp-dash-card">
+                  <img src="img/work-3.jpg" alt="Niche pattern thumbnail study" loading="lazy" decoding="async">
+                  <span>Ref B</span>
+                </div>
+                <div class="bp-dash-bar">
+                  <span>Audience CTR Gap</span>
+                  <b>+3.1% Target</b>
+                </div>
+              </div>
+              <span class="bp-float" style="top: 8px; right: 8px;"><span class="bp-float-dot"></span>Niche Audit</span>
+              <div class="bp-hover-detail">Competitor hooks · Visual patterns</div>
+            </div>
+            <h3>Discovery &amp; Strategy</h3>
+            <p>I analyze your niche, competitors, and audience behavior to identify the visual patterns that attract attention. This research helps me create thumbnails that stand out and connect with the right viewers.</p>
+          </li>
+
+          <li class="bp-step" data-bp-step="1">
+            <div class="bp-step-top">
+              <span class="bp-num">02</span>
+              <span class="bp-stage-tag mono">Concepts</span>
+            </div>
+            <div class="bp-visual">
+              <div class="bp-mood">
+                <div class="bp-mood-main">
+                  <img src="img/work-2.jpg" alt="Storytelling thumbnail concept moodboard" loading="lazy" decoding="async">
+                </div>
+                <div class="bp-sketches">
+                  <div class="bp-sketch is-picked"><span>Layout A</span><span>★</span></div>
+                  <div class="bp-sketch"><span>Layout B</span><span>—</span></div>
+                  <div class="bp-sketch"><span>Layout C</span><span>—</span></div>
+                </div>
+              </div>
+              <span class="bp-float" style="top: 8px; left: 8px;"><span class="bp-float-dot"></span>3 Concepts</span>
+              <div class="bp-hover-detail">Curiosity · Emotion · Hook angle</div>
+            </div>
+            <h3>Ideation</h3>
+            <p>I develop strategic concepts built around curiosity, emotion, and clear visual storytelling. Every idea is designed to give viewers a compelling reason to click.</p>
+          </li>
+
+          <li class="bp-step" data-bp-step="2">
+            <div class="bp-step-top">
+              <span class="bp-num">03</span>
+              <span class="bp-stage-tag mono">Production</span>
+            </div>
+            <div class="bp-visual">
+              <div class="bp-ps">
+                <img src="img/work-4.jpg" alt="Final color-graded thumbnail composition" loading="lazy" decoding="async">
+                <div class="bp-ps-split" aria-hidden="true">
+                  <img src="img/work-4.jpg" alt="">
+                </div>
+                <div class="bp-ps-layers">
+                  <span>Cutout</span>
+                  <span>Grade</span>
+                  <span>Type</span>
+                </div>
+              </div>
+              <span class="bp-float" style="top: 8px; right: 8px;"><span class="bp-float-dot"></span>PSD + AI</span>
+              <div class="bp-hover-detail">Before / After · Layered hierarchy</div>
+            </div>
+            <h3>Design</h3>
+            <p>I transform the strongest concept into a polished thumbnail using advanced photo manipulation, composition, and visual hierarchy. Every detail is optimized for maximum impact across all devices.</p>
+          </li>
+
+          <li class="bp-step" data-bp-step="3">
+            <div class="bp-step-top">
+              <span class="bp-num">04</span>
+              <span class="bp-stage-tag mono">Publish</span>
+            </div>
+            <div class="bp-visual">
+              <div class="bp-deliver">
+                <img src="img/work-1.jpg" alt="Approved final thumbnail ready to publish" loading="lazy" decoding="async">
+                <span class="bp-float is-ok" style="top: 8px; left: 8px;"><span class="bp-float-dot"></span>Approved · 1280×720</span>
+                <div class="bp-feedback-pin">“Ready for upload ✓”</div>
+              </div>
+              <div class="bp-hover-detail">Refinements · Final export · A/B ready</div>
+            </div>
+            <h3>Delivery &amp; Feedback</h3>
+            <p>I present the final design, gather your feedback, and make any necessary refinements. Once approved, you receive a thumbnail that is ready to publish and built to compete for attention.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="trust">
+        <div class="head">
+          <div>
+            <h2 class="display">Why Creators Trust Me</h2>
+            <p>You focus on making great videos. I design thumbnails that turn impressions into views and raise your click-through rate (CTR).</p>
+          </div>
+        </div>
+        <div class="compare">
+          <div class="compare-col">
+            <h3>Typical Designers</h3>
+            <ul class="compare-list">
+              <li><span class="compare-mark" aria-hidden="true">×</span><span>Low click-through rates</span></li>
+              <li><span class="compare-mark" aria-hidden="true">×</span><span>Weak first impressions</span></li>
+              <li><span class="compare-mark" aria-hidden="true">×</span><span>Generic thumbnail styles</span></li>
+              <li><span class="compare-mark" aria-hidden="true">×</span><span>Inconsistent channel branding</span></li>
+              <li><span class="compare-mark" aria-hidden="true">×</span><span>Designs that blend into the competition</span></li>
+            </ul>
+          </div>
+          <div class="compare-col featured">
+            <h3>Working With Me</h3>
+            <ul class="compare-list">
+              <li><span class="compare-mark" aria-hidden="true">✓</span><span>Strategic thumbnail concepts</span></li>
+              <li><span class="compare-mark" aria-hidden="true">✓</span><span>Attention-grabbing compositions</span></li>
+              <li><span class="compare-mark" aria-hidden="true">✓</span><span>Fast, reliable turnaround on every project</span></li>
+              <li><span class="compare-mark" aria-hidden="true">✓</span><span>Consistent branding across your channel</span></li>
+              <li><span class="compare-mark" aria-hidden="true">✓</span><span>Thumbnails built to stand out in the feed</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials">
+        <div class="head">
+          <div>
+            <p class="mono" style="color: var(--accent); margin-bottom: 8px;">Testimonials</p>
+            <h2 class="display">Trusted by Creators</h2>
+          </div>
+        </div>
+        <div class="quotes">
+          <figure class="quote-card">
+            <blockquote>“Our CTR jumped from 4.8% to 7.9% on the first upload. The split-bowl concept sold the whole video before anyone read the title.”</blockquote>
+            <figcaption class="quote-meta">
+              <div class="quote-author">
+                <strong>Daniel Park</strong>
+                <span><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">@danielparkcooks · Food &amp; Recipe</a></span>
+              </div>
+              <span class="quote-stat mono">+3.1% CTR</span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-card">
+            <blockquote>“Three grey layouts first saved us hours of back-and-forth. We picked the strongest idea in five minutes and the final file landed the next day.”</blockquote>
+            <figcaption class="quote-meta">
+              <div class="quote-author">
+                <strong>Maya Lin</strong>
+                <span><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">@mayalinstories · Education</a></span>
+              </div>
+              <span class="quote-stat mono">24h turnaround</span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-card">
+            <blockquote>“Every thumbnail now looks unmistakably like our channel, even at tiny sidebar size. Viewers recognize our uploads immediately.”</blockquote>
+            <figcaption class="quote-meta">
+              <div class="quote-author">
+                <strong>Samir Patel</strong>
+                <span><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">@samirreads · Business &amp; Books</a></span>
+              </div>
+              <span class="quote-stat mono">Channel refresh</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="services">
+        <div class="head">
+          <div>
+            <h2 class="display">What you can order</h2>
+          </div>
+        </div>
+        <ul class="services">
+          <li>
+            <div>
+              <h3>Single thumbnail</h3>
+              <p>One finished thumbnail for one video, with one round of revisions.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Test set</h3>
+              <p>Three variants of the same video with different faces, words or colours, ready for YouTube's thumbnail test.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Channel refresh</h3>
+              <p>A consistent look across your recent uploads, with a template you can reuse.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <div class="contact">
+          <h2 class="display">Next upload needs a thumbnail?</h2>
+          <p>Fill out a quick brief below or email directly. I reply with a plan and a quote.</p>
+          <div class="mail">
+            <code id="email">johnwhite70001@gmail.com</code>
+            <button class="btn primary" type="button" id="copy">Copy email</button>
+            <a class="btn" id="mailto-direct" href="mailto:johnwhite70001@gmail.com">Open in email app</a>
+          </div>
+
+          <div class="socials" aria-label="Social links">
+            <span class="mono">Or message me on</span>
+            <a class="social-link" href="https://x.com/pixer_artist" target="_blank" rel="noopener noreferrer">X (@pixer_artist)</a>
+            <a class="social-link" href="https://www.reddit.com/u/wtouugg/s/TTcdinGZe5" target="_blank" rel="noopener noreferrer">Reddit (u/wtouugg)</a>
+          </div>
+
+          <form class="brief-form" id="brief-form">
+            <div class="brief-grid">
+              <div class="brief-field">
+                <label class="mono" for="brief-title">Video title</label>
+                <input id="brief-title" type="text" placeholder="e.g. I tried Gordon Ramsay's tofu">
+              </div>
+              <div class="brief-field">
+                <label class="mono" for="brief-channel">Channel URL</label>
+                <input id="brief-channel" type="url" placeholder="https://youtube.com/@yourchannel">
+              </div>
+              <div class="brief-field">
+                <label class="mono" for="brief-niche">Niche</label>
+                <select id="brief-niche">
+                  <option value="Food">Food</option>
+                  <option value="Education">Education</option>
+                  <option value="Books">Books</option>
+                  <option value="Business">Business</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="brief-field">
+                <label class="mono" for="brief-when">Needed by</label>
+                <input id="brief-when" type="text" placeholder="e.g. Friday · 48 hours">
+              </div>
+            </div>
+            <div class="brief-actions">
+              <button class="btn primary" type="submit">Send brief in email app</button>
+              <button class="btn" type="button" id="copy-brief">Copy brief template</button>
+            </div>
+          </form>
+
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 Hookframe</span>
+      <a href="#top">Back to top</a>
+    </footer>
+  </div>
+
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Thumbnail preview" hidden>
+    <figure>
+      <img id="lb-img" src="" alt="">
+      <figcaption>
+        <div class="lb-meta">
+          <strong id="lb-title"></strong>
+          <div class="lb-badges">
+            <span class="lb-tag mono" id="lb-tag"></span>
+            <span class="lb-stat mono" id="lb-stat"></span>
+            <span class="lb-count mono" id="lb-count"></span>
+          </div>
+        </div>
+        <span id="lb-note"></span>
+      </figcaption>
+    </figure>
+    <div class="lb-bar">
+      <button type="button" id="lb-prev" aria-label="Previous thumbnail">‹ Prev</button>
+      <button type="button" id="lb-close">Close</button>
+      <button type="button" id="lb-next" aria-label="Next thumbnail">Next ›</button>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
